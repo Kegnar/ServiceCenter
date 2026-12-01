@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ServiceCenter.DAL/ServiceCenter.DAL.csproj" Id="b4d19aa3-213b-4aa4-8b12-d9c8bb2e16f0" />
+  <Project Path="ServiceCenter.WebApi/ServiceCenter.WebApi.csproj" Id="9a36794b-1181-4fa2-9bf5-9c32bd498216" />
+  
+  <Project Path="ServiceCenter/ServiceCenter.csproj" />
+</Solution>

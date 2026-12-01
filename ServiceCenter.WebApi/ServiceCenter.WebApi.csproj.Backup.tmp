@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>a3c84278-b8d7-4b70-9c45-db5eb3c12fd8</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.12" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ServiceCenter.DAL\ServiceCenter.DAL.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="ServiceCenter.DAL">
+      <HintPath>..\ServiceCenter.DAL\bin\Debug\net10.0\ServiceCenter.DAL.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>

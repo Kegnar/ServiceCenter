@@ -1,0 +1,6 @@
+@ServiceCenter.WebApi_HostAddress = http://localhost:5223
+
+GET {{ServiceCenter.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
